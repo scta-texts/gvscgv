@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>3</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>3</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="1-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00098">
+        <head xml:id="gvscgv-t00098-Hd1e98">3</head>
+        <head xml:id="gvscgv-t00098-Hd1e100" type="question-title">Scientiae quae</head>
+        <p xml:id="gvscgv-t00098-d1e103">
+          <lb ed="#V" n="54"/>Scientiae quae 3
+        </p>
+        <p xml:id="gvscgv-t00098-d1e108">
+          <lb ed="#V" n="55"/>Sed qua scientia contemplandum 
+          <lb ed="#V" n="56"/>sit, Philosophi contendunt, rati satis
+          <lb ed="#V" n="57"/>esse doctrinarum, si sint illae, quas 
+          <lb ed="#V" n="58"/>ipsi commenti sunt duce natura. 
+          <pb ed="#V" n="2-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>Philosophi <subst><del rend="strikethrough">na</del><add place="in-line">in</add></subst>quam peripatetici, alii 
+          <lb ed="#V" n="2"/>enim non tantum sibi arrogantes, 
+          <lb ed="#V" n="3"/>pedibus in sententiam veniunt di<lb ed="#V" break="no" n="4"/>cuntque 
+          oraculorum fidem necessa<lb ed="#V" break="no" n="5"/>riam, 
+          ut in Timeo Plato: ex quatu<lb ed="#V" break="no" n="6"/>or 
+          defendi id potest, Primo ex 
+          <lb ed="#V" n="7"/>fine, quem cognosci oportet, ut 
+          <lb ed="#V" n="8"/>scopon a sagittante: sed is naturae 
+          <lb ed="#V" n="9"/>vires excedit, ergo cognitione opus 
+          <lb ed="#V" n="10"/>est, longe eminentiore quam naturae: 
+          <lb ed="#V" n="11"/>Secundo ex convenientia &amp; propor<lb ed="#V" break="no" n="12"/>tione: 
+          cognitio de diuinis est du<lb ed="#V" break="no" n="13"/>plex, 
+          per effectus, &amp; per essentiam, 
+          <lb ed="#V" n="14"/>illa habet Phylosophiam, ergo haec 
+          <lb ed="#V" n="15"/>aliam habeat scientiam necesse 
+          <lb ed="#V" n="16"/>est sibi convenientem: Tertio ex 
+          <lb ed="#V" n="17"/><sic>pluribus<!--particularibus--></sic>, quae haec scientia docet, 
+          ad quae nulla alia doctrina per<lb ed="#V" break="no" n="18"/>tingit: 
+          ut ergo obiectum dat spe<lb ed="#V" break="no" n="19"/>ciem 
+          scientiae, ita etiam dat ne<lb ed="#V" break="no" n="20"/>cessitatem: 
+          Quarto ex iis ipsis, quae 
+          <lb ed="#V" n="21"/>natura intelliguntur, ut communi<lb ed="#V" break="no" n="22"/>us 
+          a particularibus, ut citius non
+          <lb ed="#V" n="23"/>per totam aetatem, ut certius non 
+          <lb ed="#V" n="24"/>cum Philosophorum concertationi<lb ed="#V" break="no" n="25"/>bus,
+          quae summam arguunt incer<lb ed="#V" break="no" n="26"/>titudinem: 
+          Hinc Plato in Timeo 
+          <lb ed="#V" n="27"/><sic>a Deo<!--adeo--></sic> credendum inuentis ait, 
+          <lb ed="#V" n="28"/>quatenus fuerint ab oraculo con<lb ed="#V" break="no" n="29"/>firmata. 
+          Plato in Epistola 
+          <lb ed="#V" n="30"/>scientiam diuinam nunc ponit, nunc 
+          <lb ed="#V" n="31"/>aufert, ponit ex oraculo, absque 
+          <lb ed="#V" n="32"/>oraculo tollit. Possunt dari rati<lb ed="#V" break="no" n="33"/>ones 
+          quinque pro Philosophia, 
+          <lb ed="#V" n="34"/><sic>prima<!--primo--></sic> ob foelicitatem, contempla<lb ed="#V" break="no" n="35"/>tio, 
+          secundo habitu bene opera<lb ed="#V" break="no" n="36"/>ri, 
+          &amp; potentia intueri omnia, cum uult 
+          <lb ed="#V" n="37"/>perfecte, Tertio rerum possessione
+          <lb ed="#V" n="38"/>meliore quam aurum, Quarto 
+          <lb ed="#V" n="39"/>cognitione, quae est propria ho<lb ed="#V" break="no" n="40"/>mini.
+          Quinto perfecta cognitione, 
+          <lb ed="#V" n="41"/>per causas, Egyptii, Graeci, Sire<lb ed="#V" break="no" n="42"/>nes: 
+          Latini. <quote xml:id="gvscgv-t00098-Qd1e227">felix qui potuit</quote>, bene 
+          <lb ed="#V" n="43"/>vivere primo. Secundo bene age<lb ed="#V" break="no" n="44"/>re 
+          habitu. Tertio bene possidere 
+          <lb ed="#V" n="45"/>Quarto <subst><del>cognoscene</del><add place="margin-right">cognoscere</add></subst>. Quinto, causis. 
+          <lb ed="#V" n="46"/>Contra tamen pro Theologia haec 
+          <lb ed="#V" n="47"/>eadem.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>6</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>6</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="2-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00154">
+        <head xml:id="gvscgv-t00154-Hd1e98">6</head>
+        <head xml:id="gvscgv-t00154-Hd1e100" type="question-title">Subalterna</head>
+        <p xml:id="gvscgv-t00154-d1e103">
+          <lb ed="#V" n="37"/>Subalterna 6
+        </p>
+        <p xml:id="gvscgv-t00154-d1e108">
+          <lb ed="#V" n="38"/>Moueri non oportet, quod principia 
+          <lb ed="#V" n="39"/>huius scientiae nota sensu non sint,
+          <lb ed="#V" n="40"/>nam et inter scientias humanas 
+          <lb ed="#V" n="41"/>hoc accidit, quod genus quoddam 
+          <lb ed="#V" n="42"/>illarum est, quod per se sua princi<lb ed="#V" break="no" n="43"/>pia 
+          non manifestat, sed a superio<lb ed="#V" break="no" n="44"/>re 
+          scientia, tanquam a magistra 
+          <lb ed="#V" n="45"/>&amp; discit et accipit: ut Musica 
+          <lb ed="#V" n="46"/>ab Arithmetica, &amp; Spectatrix a 
+          <lb ed="#V" n="47"/>Geometria, quasi altera causam, 
+          <lb ed="#V" n="48"/>altera quae fiunt complectatur: Ita 
+          <lb ed="#V" n="49"/>haec scientia, a diuina scientia 
+          <lb ed="#V" n="50"/>gignitur ut a causa, quam se<lb ed="#V" break="no" n="51"/>quitur, 
+          quam imitatur, cuius simi<lb ed="#V" break="no" n="52"/>litudo, 
+          impressio quaedam est, 
+          <lb ed="#V" n="53"/>atque imago: Musica sua prin<lb ed="#V" break="no" n="54"/>cipia 
+          non nouit, sed superiori sci<lb ed="#V" break="no" n="55"/>entiae 
+          nota credit, ideo scientia 
+          <lb ed="#V" n="56"/>est: ita scientia haec principia 
+          <lb ed="#V" n="57"/>non novit omnino, sed superiori sci<lb ed="#V" break="no" n="58"/>entiae 
+          nota esse intelligit, ideo sci<lb ed="#V" break="no" n="59"/>entia 
+          est, quam subalternam uocant:
+          <pb ed="#V" n="3-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>non subiecto, quod sit sub superioris 
+          <lb ed="#V" n="2"/>subiecto, idem est enim utriusque
+          <lb ed="#V" n="3"/>subiectum: sed tantum ratione co<lb ed="#V" break="no" n="4"/>gnoscendi 
+          quod enim illic perfecte, 
+          <lb ed="#V" n="5"/>hic imperfecte cognoscitur: Plato 
+          <lb ed="#V" n="6"/>haec in epistola docuit, cum ait, non 
+          <lb ed="#V" n="7"/>doctrina, sed consuetudine potius 
+          <lb ed="#V" n="8"/>mentis cum re diuina scientiam 
+          <lb ed="#V" n="9"/>hanc quasi lumen erumpere, Ver<lb ed="#V" break="no" n="10"/>bis 
+          inquit ut aliae declarari non potest 
+          <lb ed="#V" n="11"/>sed diuturna circa id ipsum consu<lb ed="#V" break="no" n="12"/>etudine 
+          fieri, &amp; subito tanquam ab 
+          <lb ed="#V" n="13"/>igne scintillante fulgere lumen in 
+          <lb ed="#V" n="14"/>anima: ab illo igitur imprimi in a<lb ed="#V" break="no" n="15"/>nima 
+          scientiam uult, cuius coniunc<lb ed="#V" break="no" n="16"/>tione 
+          scientia imprimatur, quid 
+          <lb ed="#V" n="17"/>quod nullam scientiam uocat, nisi sci<lb ed="#V" break="no" n="18"/>ens 
+          intellectum hauserit, qui est 
+          <lb ed="#V" n="19"/>principiorum cognitio, atque haec ab 
+          <lb ed="#V" n="20"/>ipsis in nos principiis manat epi<lb ed="#V" break="no" n="21"/>stola 
+          haec septima disseruit Plato.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

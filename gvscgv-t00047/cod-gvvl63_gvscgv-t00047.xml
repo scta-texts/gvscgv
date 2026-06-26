@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Prooemium</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Prooemium</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="1-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00047">
+        <head xml:id="gvscgv-t00047-Hd1e98">Prooemium</head>
+        <p xml:id="gvscgv-t00047-d1e100">
+          <pb ed="#V" n="1-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>Quoniam summum hominis bonum in alia uita est, ubi Deo iungitur, 
+          <lb ed="#V" n="2"/>&amp; diuinam cernit essentiam: Hic autem summum bonum asse<lb ed="#V" break="no" n="3"/>quimur, 
+          quod in terris dari homini potest, Deo iungimur quam max<lb ed="#V" break="no" n="4"/>ime 
+          fieri potest, potest autem quam maxime, si mente ac uoluntate, 
+          <lb ed="#V" n="5"/>contemplatione, atque amore iungimur. Quapropter paranda est mensa 
+          <lb ed="#V" n="6"/>animo, unde semper diuinos sumat cibos, intelligentiae, uoluntasque 
+          <lb ed="#V" n="7"/>comes diuinissima fruatur uoluptate. &amp; ne labore, taediove deterreatur, 
+          <lb ed="#V" n="8"/>idem agam, quod delicatis fieri solet conuiuis, qui ad <sic>fastidium<!-- fastigium --></sic> de<lb ed="#V" break="no" n="9"/>clinandum, 
+          parum sibi ciborum apponi iubent, id uero &amp; selectum, et 
+          <lb ed="#V" n="10"/>pretiosum; sententias ergo diuinas breuissimo compendio <sic>prestringam<!--perstringam--></sic>, 
+          <lb ed="#V" n="11"/>ut praesto semper mens habeat, quod sumat, unde quantum postea 
+          <lb ed="#V" n="12"/>placuerit possit, &amp; quae gustaverit ruminare; &amp; quae maxime de<lb ed="#V" break="no" n="13"/>lectaverint, 
+          meditari.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

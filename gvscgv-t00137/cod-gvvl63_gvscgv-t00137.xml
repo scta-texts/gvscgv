@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>5</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>5</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="2-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00137">
+        <head xml:id="gvscgv-t00137-Hd1e98">5</head>
+        <head xml:id="gvscgv-t00137-Hd1e100" type="question-title">Scientia est</head>
+        <p xml:id="gvscgv-t00137-d1e103">
+          <lb ed="#V" n="8"/>Scientia est 5
+        </p>
+        <p xml:id="gvscgv-t00137-d1e108">
+          <lb ed="#V" n="9"/>Verum opinionem, &amp; fidem hanc 
+          <lb ed="#V" n="10"/>esse quidam putant, non scientiam: quod 
+          <lb ed="#V" n="11"/>principia non habet sensu nota, sed sci<lb ed="#V" break="no" n="12"/>entia 
+          procul dubio est, Primo quoniam 
+          <lb ed="#V" n="13"/>est de causa rerum omnium: scire autem, 
+          <lb ed="#V" n="14"/>&amp; scientia est omnis intelligentia, quae 
+          <lb ed="#V" n="15"/>per causam facta est. Deinde est de 
+          <lb ed="#V" n="16"/>uno genere, partes proprietatesque con<lb ed="#V" break="no" n="17"/>templans 
+          <lb ed="#V" n="18"/>non quidem causae, quae partes 
+          <lb ed="#V" n="19"/>non habet, sed effectuum, &amp; eorum quae in 
+          <lb ed="#V" n="20"/>causa sunt, quae intelligi a nobis, nisi 
+          <lb ed="#V" n="21"/>distinctis cognitionum &amp; nominum par<lb ed="#V" break="no" n="22"/>tibus 
+          non possunt, Tertio divinum lumen 
+          <lb ed="#V" n="23"/>non est humano imbecillius; non itaque 
+          <lb ed="#V" n="24"/>hoc scientiam facit, quam id non fa<lb ed="#V" break="no" n="25"/>ciet, 
+          Quarto habet principia, unde 
+          <lb ed="#V" n="26"/>conclusiones necessaria connexione trahit: 
+          non igitur opinio, non fides sola est, sed
+          <lb ed="#V" n="27"/>etiam scientia. Quod uero dicitur in 
+          <lb ed="#V" n="28"/>principio de principiis non notis, imo et 
+          <lb ed="#V" n="29"/>illa notissima sunt &amp; in natura, &amp; iis, 
+          qui fine potiti sunt, ubi principia per 
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="30"/>essentiam dignoscunt. Hinc Pla<lb ed="#V" break="no" n="31"/>to 
+          in Alcibiade 2o non solum hanc op<lb ed="#V" break="no" n="32"/>time 
+          scientiam uocat, sed quicum<lb ed="#V" break="no" n="33"/>que 
+          sine hac sciant, male scire 
+          <lb ed="#V" n="34"/>testatur: ut de Margete Home<lb ed="#V" break="no" n="35"/>rus 
+          qui, cum multa nosset, ma<lb ed="#V" break="no" n="36"/>le 
+          norat omnia.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

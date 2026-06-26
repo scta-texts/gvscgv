@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>4</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>4</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="2-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00118">
+        <head xml:id="gvscgv-t00118-Hd1e98">4</head>
+        <p xml:id="gvscgv-t00118-d1e100">
+          <lb ed="#V" n="48"/>Hic quarta sententia ponenda 
+          <lb ed="#V" n="49"/>est, quod maxime detestanda est 
+          <lb ed="#V" n="50"/>Philosophia, primo quia uerae sci<lb ed="#V" break="no" n="51"/>entiae 
+          repugnat, secundo quia fal<lb ed="#V" break="no" n="52"/>sa 
+          docet de creatura, &amp; creatore. 
+          <lb ed="#V" n="53"/>Tertio, quia est ruina hominis, et 
+          <lb ed="#V" n="54"/>generis humani, quia tollit foeli<lb ed="#V" break="no" n="55"/>citatem, 
+          quae aeterna esse vult, &amp; 
+          <lb ed="#V" n="56"/>ideo in caelo tantum, ubi semper 
+          <lb ed="#V" n="57"/>vita: hic humi, ubi mors, et ideo 
+          <lb ed="#V" n="58"/>Mezentius. Quarto quia humanam cor<lb ed="#V" break="no" n="59"/>rumpit 
+          uitam, et mores, qui sunt media 
+          <!-- line drops down -->ad finem <!-- looks like catch word, but isn't --> 
+          <pb ed="#V" n="2-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>quia sine aeternitate, nemo movetur 
+          <lb ed="#V" n="2"/>ad bene agendum <sic>recte<!--ratione--></sic>, cum ne illa 
+          <lb ed="#V" n="3"/>quidem sat sit. Quinto tollit religi<lb ed="#V" break="no" n="4"/>onem, 
+          &amp; pietatem, unde auxilium ad 
+          <lb ed="#V" n="5"/>finem et media, &amp; ideo Egypti in hos 
+          <lb ed="#V" n="6"/>et Trismegistus: Romani Numae libri, Grae<lb ed="#V" break="no" n="7"/>ci 
+          Sirenes
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

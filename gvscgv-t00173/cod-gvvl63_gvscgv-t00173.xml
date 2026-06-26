@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>7</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>7</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="3-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00173">
+        <head xml:id="gvscgv-t00173-Hd1e98">7</head>
+        <head xml:id="gvscgv-t00173-Hd1e100" type="question-title">Sapientia</head>
+        <p xml:id="gvscgv-t00173-d1e103">
+          <lb ed="#V" n="22"/>Sapientia 7
+        </p>
+        <p xml:id="gvscgv-t00173-d1e108">
+          <lb ed="#V" n="23"/>Scientia causas inferiores ue<lb ed="#V" break="no" n="24"/>stigat, 
+          sapientia superiores, haec 
+          <lb ed="#V" n="25"/>igitur sapientia dici uult. Primo 
+          <lb ed="#V" n="26"/>quia causas altissimas scrutatur: 
+          <lb ed="#V" n="27"/>Secundo quoniam altissimo lumine 
+          <lb ed="#V" n="28"/>diuino scilicet quod altius rem pan<lb ed="#V" break="no" n="29"/>dit. 
+          Tertio sola haec sapientia est, 
+          <lb ed="#V" n="30"/>cum Metaphysica, quae naturam 
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="31"/>sequitur, falsa de Deo predicet: 
+          <lb ed="#V" n="32"/>hanc Plato ridet, quae causam ponat 
+          <lb ed="#V" n="33"/>rerum, quam postea obliuiscitur 
+          <lb ed="#V" n="34"/>esse causam, quodque causas nosse ar<lb ed="#V" break="no" n="35"/>bitretur 
+          quas <sic>materiae</sic> norit: &amp; in 
+          <lb ed="#V" n="36"/>Timaeo eos sapientes appellat, qui cau<lb ed="#V" break="no" n="37"/>sas 
+          persequantur, non necessario 
+          <lb ed="#V" n="38"/>mouentes, quae instrumenta sunt, 
+          <lb ed="#V" n="39"/>sed quae et <sic>libere</sic> &amp; uoluntate cum 
+          <lb ed="#V" n="40"/>agere placet agit: Quarto simile 
+          <lb ed="#V" n="41"/>gignit simile, sapientia itaque diui<lb ed="#V" break="no" n="42"/>na 
+          hanc in animam, ut Sol lucem in 
+          <lb ed="#V" n="43"/>Lunam infundit: quare cum sola
+          <lb ed="#V" n="44"/>haec fiant a sapientia, sola meretur 
+          <lb ed="#V" n="45"/>sapientiae nomen: Quinto haec diui<lb ed="#V" break="no" n="46"/>na
+          sapientia altissima docet multo 
+          <lb ed="#V" n="47"/>altiora, quam aliae, sola ergo et altissi<lb ed="#V" break="no" n="48"/>ma 
+          est, et sapientia. ideo ait <quote xml:id="gvscgv-t00173-Qd1e173">Ego 
+          <lb ed="#V" n="49"/>ex ore altissimi prodii</quote>, ubi et causa, 
+          <lb ed="#V" n="50"/>&amp; altitudo significatur: erit ergo 
+          <lb ed="#V" n="51"/>scientia. si communi ratione scientiam 
+          <lb ed="#V" n="52"/>sumas, erit &amp; sapientia, si proprio 
+          <lb ed="#V" n="53"/>uocabulo nominaueris.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

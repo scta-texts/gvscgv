@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>2</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>2</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="1-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00081">
+        <head xml:id="gvscgv-t00081-Hd1e98">2</head>
+        <head xml:id="gvscgv-t00081-Hd1e100" type="question-title">Amor necessarius</head>
+        <p xml:id="gvscgv-t00081-d1e103">
+          <lb ed="#V" n="19"/>Amor necessarius 2
+        </p>
+        <p xml:id="gvscgv-t00081-d1e108">
+          <lb ed="#V" n="20"/>Contemplatio summi boni, solo intel<lb ed="#V" break="no" n="21"/>lectu, 
+          nisi etiam voluntate ametur, 
+          <lb ed="#V" n="22"/>non est satis. primo ex nobis qui per<lb ed="#V" break="no" n="23"/>fecti 
+          non sumus per potentiam in<lb ed="#V" break="no" n="24"/>tellectus 
+          tantum, nisi etiam uo<lb ed="#V" break="no" n="25"/>luntas 
+          perficiatur. Amor igitur 
+          <lb ed="#V" n="26"/>est necessarius: Deinceps summum 
+          <lb ed="#V" n="27"/>bonum non respicit intellectum 
+          <lb ed="#V" n="28"/>cuius obiectum est uerum, sed respicit 
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="29"/>uoluntatem: summum itaque bonum 
+          <lb ed="#V" n="30"/>per uoluntatem assequamur, opor<lb ed="#V" break="no" n="31"/>tet 
+          ut id assequuti esse uideamur: 
+          <lb ed="#V" n="32"/>Tertio intellectus habet simulitudi<lb ed="#V" break="no" n="33"/>nem 
+          rei, uoluntas ad rem ipsam con<lb ed="#V" break="no" n="34"/>tendit: 
+          ut res itaque similitudinem 
+          <lb ed="#V" n="35"/>praestat, ita amor excellit intelligen<lb ed="#V" break="no" n="36"/>tiam;
+          aut intelligentia sine amore 
+          <lb ed="#V" n="37"/>non beat, cum id quod est prestanti<lb ed="#V" break="no" n="38"/>us 
+          relinquat: hoc Plato sensit late 
+          <lb ed="#V" n="39"/>in Symposio, de amore a quo homi<lb ed="#V" break="no" n="40"/>nes 
+          foelices fieri docet, felices e<lb ed="#V" break="no" n="41"/>tiam 
+          ab eo Deos fieri: Denique colli<lb ed="#V" break="no" n="42"/>git 
+          amorem esse optimum, qui nos 
+          <lb ed="#V" n="43"/>Deo faciat amicos. Hinc Paulus cha<lb ed="#V" break="no" n="44"/>ritatem 
+          facit optimam, &amp; Christus 
+          <lb ed="#V" n="45"/>hoc unum praeceptum statuit, unde 
+          <lb ed="#V" n="46"/>et ipsa lex pendet, &amp; Prophetae: 
+          <lb ed="#V" n="47"/>qui charitatem habet, partem ha<lb ed="#V" break="no" n="48"/>bet 
+          foelicitatis, quia etiam contem<lb ed="#V" break="no" n="49"/>plationes 
+          habet, is totam habet, 
+          <lb ed="#V" n="50"/>quae hic haberi potest; qui autem
+          <lb ed="#V" n="51"/>solam intelligentiam sequitur, is 
+          <lb ed="#V" n="52"/>foelicitatem non habet, umbram 
+          <lb ed="#V" n="53"/>potius, <add place="margin-right">sine luce</add> quam lucem sequitur.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

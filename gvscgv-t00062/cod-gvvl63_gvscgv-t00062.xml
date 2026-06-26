@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>1</title>
+        <author ref="#per-gv44gv">Giles of Viterbo</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>1</title>
+          <date when="2026-06-26">June 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref>Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-gvvl63">Vat. lat. 6325</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition. </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-06-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="1-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="gvscgv-t00062">
+        <head xml:id="gvscgv-t00062-Hd1e98">1</head>
+        <head xml:id="gvscgv-t00062-Hd1e100" type="question-title">Felices hic sumus</head>
+        <p xml:id="gvscgv-t00062-d1e103">
+          <lb ed="#V" n="14"/>Felices hic sumus 1
+        </p>
+        <p xml:id="gvscgv-t00062-d1e108">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="15"/>Quaeri solet, an sit homini summum 
+          <lb ed="#V" n="16"/>bonum? Plato in Gorgia, <quote xml:id="gvscgv-t00062-Qd1e116">foelix in<lb ed="#V" break="no" n="17"/>quit 
+            eris uiuus, &amp; mortuus si me 
+            <lb ed="#V" n="18"/>sequaris</quote>: probatur id quidem fa<lb ed="#V" break="no" n="19"/>cile, 
+          Nam in contemplatione diui<lb ed="#V" break="no" n="20"/>na 
+          felicitas est, ut Aristoteles &amp; sacri 
+          <lb ed="#V" n="21"/>dicunt, duae contemplationes, duae 
+          <lb ed="#V" n="22"/>ergo foelicitates, illa per essentiam 
+          <lb ed="#V" n="23"/>summa in patria, haec per speciem 
+          <lb ed="#V" n="24"/>participata in uia, &amp; peregrina<lb ed="#V" break="no" n="25"/>tione: 
+          Secundo foelicitas est o<lb ed="#V" break="no" n="26"/>peratione 
+          perfecta secundum uirtu<lb ed="#V" break="no" n="27"/>tem, 
+          sed hic habemus hanc opera<lb ed="#V" break="no" n="28"/>tionem, 
+          quae perfecta est, ut hic 
+          <lb ed="#V" n="29"/>haberi potest, habemus igitur et 
+          <lb ed="#V" n="30"/>foelicitatem: Tertio Primum mouet 
+          <cb ed="#V" n="c"/>
+          <lb ed="#V" n="31"/>ut amatum, atque optatum &amp; omnium 
+          <lb ed="#V" n="32"/>finis, ergo illa finem assequuntur, 
+          <lb ed="#V" n="33"/>quae illi optimo modo, ut natura fert, 
+          <lb ed="#V" n="34"/>sese adiungunt. hic modus est no<lb ed="#V" break="no" n="35"/>bis 
+          optimus per optimam poten<lb ed="#V" break="no" n="36"/>tiam, 
+          atque actum optimum: beati igitur 
+          <lb ed="#V" n="37"/>hic sumus, beatitudine tamen se<lb ed="#V" break="no" n="38"/>cundaria, 
+          atque imperfecta: sic uetus 
+          lex ait <quote xml:id="gvscgv-t00062-Qd1e169">Beati qui scrutantur te<lb ed="#V" break="no" n="39"/>stimonia 
+            eius</quote>, id est revelationum 
+          <lb ed="#V" n="40"/>scientiam, quae est Theologia: ita 
+          <lb ed="#V" n="41"/>et nova lex <quote xml:id="gvscgv-t00062-Qd1e178">Beati oculi, qui uident, 
+            <lb ed="#V" n="42"/>quae uos uidetis</quote>: illis enim primo aper<lb ed="#V" break="no" n="43"/>ta 
+          fuere omnia. &amp; hoc sibi supra 
+          <lb ed="#V" n="44"/>Plato uoluit, et Cicero de republica foelicita<lb ed="#V" break="no" n="45"/>tem 
+          in causarum contemplatione, 
+          <pb ed="#V" n="1-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>illae ideae sunt divinae in essentia 
+          <lb ed="#V" n="2"/>diuina fulgentes: qui itaque illam 
+          <lb ed="#V" n="3"/>essentiam, ubi sunt rerum causae,
+          <lb ed="#V" n="4"/>contemplatur, foelix est, quod Ma<lb ed="#V" break="no" n="5"/>ro 
+          ab eo suscepit, <quote xml:id="gvscgv-t00062-Qd1e205">Felix qui potuit rerum
+            cognoscere causas</quote>: sed foe<lb ed="#V" break="no" n="6"/>licitas 
+          prima ardet ut flamma, se<lb ed="#V" break="no" n="7"/>cundaria 
+          ab illa manans tepida &amp; 
+          <lb ed="#V" n="8"/>obscura est ut fumus: hinc Vlixes 
+          <lb ed="#V" n="9"/>cum patriam non potest, patriae fu<lb ed="#V" break="no" n="10"/>mum 
+          desiderat, cuius obscuritate, 
+          <lb ed="#V" n="11"/>fides, calore, amor illius significatur
+          <lb ed="#V" n="12"/>Qui se ignem esse Moisi non negauit, 
+          <lb ed="#V" n="13"/>id est pulcritudinem, omnes cognoscen<lb ed="#V" break="no" n="14"/>tium 
+          voluntates accendentem: di<lb ed="#V" break="no" n="15"/>uinos 
+          uero radios, qui in superiore 
+          <lb ed="#V" n="16"/>mentium loco lux dicuntur, fumum hic uocari, &amp; Moyses in monte Sy<lb ed="#V" break="no" n="17"/>nai, 
+          &amp; Esaias in sedentis Dei vi<lb ed="#V" break="no" n="18"/>sione 
+          significavit.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>
